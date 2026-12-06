@@ -23,7 +23,8 @@ Output:
 Output Dimension: 9
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Streptococcus 
-  pneumoniae from 8 ChEMBL-trained sub-models, plus a consensus score weighted by sub-model performance and training-set size.
+  pneumoniae from 8 ChEMBL-trained sub-models, plus a consensus score weighted 
+  by sub-model performance and training-set size.
 Tag:
   - Gram-positive bacteria
   - Antimicrobial activity
@@ -48,8 +49,8 @@ Docker Architecture:
   - AMD64
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos5q52_v5.sif
-Model Size: 170.0
-Environment Size: 7923.0
+Model Size: 172.0
+Environment Size: 7954.0
 Image Size: 3927.82
 Computational Performance 1: 46.88
 Computational Performance 2: 36.92
